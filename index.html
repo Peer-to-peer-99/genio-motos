@@ -46,7 +46,24 @@
     .feature-list{display:grid;grid-template-columns:1fr 1fr;gap:17px;margin-top:28px}.feature{display:flex;align-items:center;gap:10px;color:#dce5de;font-size:13px}.check{width:22px;height:22px;border-radius:6px;background:rgba(25,199,121,.12);color:var(--lime);display:grid;place-items:center;font-size:13px}
     .services{background:linear-gradient(180deg,rgba(16,27,21,.55),rgba(7,17,13,.1));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.info-card{background:linear-gradient(145deg,#14221a,#0d1711);border:1px solid var(--line);border-radius:12px;padding:28px;min-height:225px;position:relative;overflow:hidden;transition:transform .3s,border-color .3s}.info-card:hover{transform:translateY(-7px);border-color:rgba(25,199,121,.5)}.card-number{font-family:var(--font-display);font-size:13px;color:var(--lime);letter-spacing:1px}.card-icon{width:47px;height:47px;border:1px solid rgba(25,199,121,.28);background:rgba(25,199,121,.08);border-radius:11px;display:grid;place-items:center;color:var(--lime);font-size:22px;margin:20px 0}.info-card h3{font-family:var(--font-display);font-size:26px;text-transform:uppercase;margin:0 0 8px}.info-card p{color:var(--muted);font-size:13px;margin:0}
     .catalog-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.catalog-card{padding:30px;border:1px solid var(--line);border-radius:12px;background:var(--surface);display:flex;align-items:center;gap:22px;min-height:185px}.catalog-art{flex:0 0 100px;height:120px;border-radius:9px;background:linear-gradient(145deg,#1d3528,#0b1710);display:grid;place-items:center;color:var(--lime);font-size:40px}.catalog-card h3{font-family:var(--font-display);font-size:26px;text-transform:uppercase;margin:0 0 5px}.catalog-card p{font-size:13px;color:var(--muted);margin:0 0 12px}.text-link{color:var(--lime);font-size:12px;font-weight:700}
-    .contact{padding:85px 0;background:linear-gradient(110deg,#0d2b1b,#087a45);position:relative;overflow:hidden}.contact:after{content:"GM";position:absolute;right:4%;bottom:-100px;font-family:var(--font-display);font-weight:800;font-size:330px;color:rgba(255,255,255,.045);line-height:1}.contact-inner{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:35px}.contact h2{font-family:var(--font-display);font-size:clamp(42px,5vw,62px);line-height:.95;text-transform:uppercase;margin:13px 0}.contact p{color:#d1e8da;margin:0}.contact .eyebrow{color:#c3ffdf}.contact .eyebrow:before{background:#c3ffdf}.contact .button{background:#f4fff8;color:#06351d}
+
+    .location-section{background:linear-gradient(180deg,rgba(16,27,21,.55),rgba(7,17,13,.1));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .location-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;align-items:stretch}
+    .location-card{padding:34px;border:1px solid rgba(25,199,121,.25);border-radius:14px;background:linear-gradient(145deg,#14221a,#0b1510);display:flex;flex-direction:column;justify-content:center;min-height:320px}
+    .location-pin{width:76px;height:76px;border:1px solid rgba(25,199,121,.5);border-radius:50%;display:grid;place-items:center;color:var(--lime);font-size:32px;margin-bottom:24px;position:relative}
+    .location-pin:before,.location-pin:after{content:"";position:absolute;inset:-9px;border:1px solid rgba(25,199,121,.32);border-radius:50%;animation:location-ping 2.4s ease-out infinite}
+    .location-pin:after{animation-delay:1.2s}
+    @keyframes location-ping{0%{transform:scale(.75);opacity:.8}100%{transform:scale(1.55);opacity:0}}
+    .location-status{color:var(--lime);font-size:11px;font-weight:700;letter-spacing:1.7px;text-transform:uppercase;margin-bottom:10px}
+    .location-card h3{font-family:var(--font-display);font-size:34px;line-height:1;text-transform:uppercase;margin:0 0 12px}
+    .location-card p{color:var(--muted);font-size:14px;margin:0 0 24px}
+    .location-address{display:flex;gap:12px;align-items:flex-start;color:#e3ebe5;font-size:14px;margin-bottom:24px}
+    .location-address span{color:var(--lime);font-size:19px}
+    .map-frame{min-height:320px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#101b15;position:relative}
+    .map-frame iframe{width:100%;height:100%;min-height:320px;border:0;filter:grayscale(.85) invert(.9) contrast(.9) hue-rotate(80deg)}
+    .map-caption{position:absolute;left:16px;bottom:16px;background:rgba(7,17,13,.92);border:1px solid rgba(25,199,121,.35);border-radius:8px;padding:10px 14px;font-size:11px;color:#dce5de;pointer-events:none}
+    @media(max-width:800px){.location-grid{grid-template-columns:1fr}.map-frame,.map-frame iframe{min-height:280px}}
+\n    .contact{padding:85px 0;background:linear-gradient(110deg,#0d2b1b,#087a45);position:relative;overflow:hidden}.contact:after{content:"GM";position:absolute;right:4%;bottom:-100px;font-family:var(--font-display);font-weight:800;font-size:330px;color:rgba(255,255,255,.045);line-height:1}.contact-inner{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:35px}.contact h2{font-family:var(--font-display);font-size:clamp(42px,5vw,62px);line-height:.95;text-transform:uppercase;margin:13px 0}.contact p{color:#d1e8da;margin:0}.contact .eyebrow{color:#c3ffdf}.contact .eyebrow:before{background:#c3ffdf}.contact .button{background:#f4fff8;color:#06351d}
     footer{padding:35px 0;background:#050c08}.footer-row{display:flex;align-items:center;justify-content:space-between;gap:25px}.footer-copy{color:#829087;font-size:11px}.social{display:flex;gap:17px;color:#c4d0c7;font-size:12px}.social a:hover{color:var(--lime)}
     .reveal{opacity:0;transform:translateY(25px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}.reveal.visible{opacity:1;transform:translateY(0)}.delay-1{transition-delay:.12s}.delay-2{transition-delay:.22s}.delay-3{transition-delay:.32s}
     .whatsapp-float{position:fixed;right:24px;bottom:24px;z-index:30;width:57px;height:57px;border-radius:50%;display:grid;place-items:center;background:#20c979;color:#042112;font-size:25px;box-shadow:0 8px 30px rgba(0,0,0,.4);transition:transform .25s}.whatsapp-float:hover{transform:translateY(-5px) scale(1.04)}
@@ -59,7 +76,7 @@
   <div class="topline"></div>
   <header><div class="container nav">
     <a class="brand" href="#inicio" aria-label="Genio Motos - início"><span class="brand-mark">G</span><span>GENIO <em>MOTOS</em></span></a>
-    <nav class="nav-links" id="navLinks" aria-label="Navegação principal"><a href="#inicio">Início</a><a href="#sobre">A oficina</a><a href="#servicos">Serviços</a><a href="#oleos">Óleos</a><a href="#contato">Contato</a></nav>
+    <nav class="nav-links" id="navLinks" aria-label="Navegação principal"><a href="#inicio">Início</a><a href="#sobre">A oficina</a><a href="#servicos">Serviços</a><a href="#oleos">Óleos</a><a href="#localizacao">Localização</a><a href="#contato">Contato</a></nav>
     <a class="button button-primary" data-whatsapp href="#">Fale pelo WhatsApp <span>↗</span></a>
     <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
   </div></header>
@@ -93,6 +110,24 @@
         <article class="catalog-card reveal delay-1"><div class="catalog-art">✳</div><div><h3>Outros produtos</h3><p>Consulte a disponibilidade de outros itens da oficina.</p><a class="text-link" data-whatsapp href="#">CONSULTAR PELO WHATSAPP ↗</a></div></article>
       </div>
     </div></section>
+
+    <section class="section location-section" id="localizacao"><div class="container">
+      <div class="section-head reveal"><div class="eyebrow">COMO CHEGAR</div><h2>Encontre a <span>Genio Motos.</span></h2><p>Estamos no bairro Boa Passagem, em Caicó. Será um prazer receber você!</p></div>
+      <div class="location-grid">
+        <div class="location-card reveal">
+          <div class="location-pin" aria-hidden="true">⌖</div>
+          <div class="location-status" id="locationStatus" aria-live="polite">Buscando endereço...</div>
+          <h3 id="locationTitle">Localizando a oficina</h3>
+          <p id="locationDescription">Preparando o caminho para você chegar até a Genio Motos.</p>
+          <div class="location-address"><span>⌖</span><div>Rua São Pedro, nº 89<br>Boa Passagem — Caicó/RN</div></div>
+          <a class="button button-primary" href="https://www.google.com/maps/search/?api=1&query=Rua%20S%C3%A3o%20Pedro%2C%2089%2C%20Boa%20Passagem%2C%20Caic%C3%B3%20-%20RN" target="_blank" rel="noreferrer">Abrir rota no Google Maps ↗</a>
+        </div>
+        <div class="map-frame reveal delay-1">
+          <iframe title="Mapa da localização da Genio Motos em Caicó" src="https://www.google.com/maps?q=Rua%20S%C3%A3o%20Pedro%2C%2089%2C%20Boa%20Passagem%2C%20Caic%C3%B3%20-%20RN&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div class="map-caption">GENIO MOTOS · BOA PASSAGEM</div>
+        </div>
+      </div>
+    </div></section>
     <section class="contact" id="contato"><div class="container contact-inner">
       <div class="reveal"><div class="eyebrow">VAMOS CONVERSAR?</div><h2>Precisa de informação?<br>Chama a Genio.</h2><p>Fale com a gente pelo WhatsApp e consulte serviços e produtos.</p></div>
       <a class="button reveal delay-1" data-whatsapp href="#">Conversar pelo WhatsApp <span>↗</span></a>
@@ -113,6 +148,14 @@
     const menuToggle = document.getElementById("menuToggle"), navLinks = document.getElementById("navLinks");
     menuToggle.addEventListener("click", () => { const isOpen = navLinks.classList.toggle("open"); menuToggle.setAttribute("aria-expanded", String(isOpen)); menuToggle.textContent = isOpen ? "×" : "☰"; });
     navLinks.querySelectorAll("a").forEach(link => link.addEventListener("click", () => { navLinks.classList.remove("open"); menuToggle.setAttribute("aria-expanded", "false"); menuToggle.textContent = "☰"; }));
+    const locationStatus = document.getElementById("locationStatus");
+    const locationTitle = document.getElementById("locationTitle");
+    const locationDescription = document.getElementById("locationDescription");
+    window.setTimeout(() => {
+      locationStatus.textContent = "Endereço encontrado";
+      locationTitle.textContent = "É aqui que estamos!";
+      locationDescription.textContent = "A Genio Motos fica no bairro Boa Passagem, em Caicó. Toque no botão para abrir a rota.";
+    }, 1700);
     const observer = new IntersectionObserver(entries => { entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add("visible"); observer.unobserve(entry.target); } }); }, { threshold: 0.14 });
     document.querySelectorAll(".reveal").forEach(element => observer.observe(element));
   </script>
