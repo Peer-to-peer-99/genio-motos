@@ -25,208 +25,95 @@
     .brand-mark{width:39px;height:39px;border:1px solid rgba(25,199,121,.55);border-radius:11px;display:grid;place-items:center;color:var(--lime);font-size:24px;transform:skew(-7deg);box-shadow:0 0 24px rgba(25,199,121,.12)}
     .brand span:last-child em{font-style:normal;color:var(--lime)}
     .nav-links{display:flex;align-items:center;gap:30px;color:#c3cdc6;font-size:13px;font-weight:600}
-    .nav-links a{transition:color .25s}
-    .nav-links a:hover{color:var(--lime)}
+    .nav-links a{transition:color .25s}.nav-links a:hover{color:var(--lime)}
     .button{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 20px;border-radius:8px;font-size:13px;font-weight:700;letter-spacing:.2px;transition:transform .25s,box-shadow .25s,background .25s;border:1px solid transparent;cursor:pointer}
-    .button:hover{transform:translateY(-3px)}
-    .button-primary{background:var(--lime);color:#04150c;box-shadow:0 8px 26px rgba(25,199,121,.18)}
-    .button-primary:hover{background:#35dc91;box-shadow:0 12px 32px rgba(25,199,121,.28)}
-    .button-outline{border-color:rgba(255,255,255,.2);color:var(--text);background:rgba(255,255,255,.025)}
-    .button-outline:hover{border-color:var(--lime);color:var(--lime)}
+    .button:hover{transform:translateY(-3px)}.button-primary{background:var(--lime);color:#04150c;box-shadow:0 8px 26px rgba(25,199,121,.18)}.button-primary:hover{background:#35dc91;box-shadow:0 12px 32px rgba(25,199,121,.28)}.button-outline{border-color:rgba(255,255,255,.2);color:var(--text);background:rgba(255,255,255,.025)}.button-outline:hover{border-color:var(--lime);color:var(--lime)}
     .menu-toggle{display:none;background:none;border:0;color:white;font-size:26px;padding:8px}
     .hero{position:relative;min-height:650px;display:flex;align-items:center;overflow:hidden;border-bottom:1px solid var(--line)}
     .hero-image{position:absolute;inset:0;background-image:linear-gradient(90deg,#07110d 0%,rgba(7,17,13,.94) 34%,rgba(7,17,13,.52) 65%,rgba(7,17,13,.2) 100%),linear-gradient(0deg,#07110d 0%,transparent 35%),url("https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=2000&q=85");background-position:center,center,center 56%;background-size:cover}
     .hero:after{content:"";position:absolute;right:-170px;top:70px;width:500px;height:500px;border:1px solid rgba(25,199,121,.12);border-radius:50%;box-shadow:0 0 0 55px rgba(25,199,121,.025),0 0 0 110px rgba(25,199,121,.02);pointer-events:none}
     .hero-content{position:relative;z-index:1;max-width:660px;padding:105px 0 120px}
-    .eyebrow{display:flex;align-items:center;gap:10px;color:var(--lime);font-size:11px;font-weight:700;letter-spacing:2.4px;text-transform:uppercase}
-    .eyebrow:before{content:"";width:28px;height:2px;background:var(--lime)}
-    h1,h2,h3,p{margin-top:0}
-    h1{font-family:var(--font-display);font-size:clamp(58px,8vw,100px);line-height:.91;letter-spacing:-1px;text-transform:uppercase;margin:22px 0}
-    h1 span{color:var(--lime);display:block}
-    .hero-copy{max-width:470px;color:#c0cbc3;font-size:16px;margin-bottom:32px}
-    .hero-actions{display:flex;gap:13px;flex-wrap:wrap}
-    .hero-note{margin-top:54px;display:flex;align-items:center;gap:12px;color:#b5c1b8;font-size:12px}
-    .pulse{width:8px;height:8px;background:var(--lime);border-radius:50%;box-shadow:0 0 0 6px rgba(25,199,121,.12)}
-    .section{padding:105px 0}
-    .section-head{max-width:650px;margin-bottom:42px}
-    .section-head h2{font-family:var(--font-display);font-size:clamp(42px,5vw,62px);line-height:.98;text-transform:uppercase;margin:15px 0}
-    .section-head h2 span{color:var(--lime)}
-    .section-head p{color:var(--muted);max-width:540px;margin-bottom:0}
+    .eyebrow{display:flex;align-items:center;gap:10px;color:var(--lime);font-size:11px;font-weight:700;letter-spacing:2.4px;text-transform:uppercase}.eyebrow:before{content:"";width:28px;height:2px;background:var(--lime)}
+    h1,h2,h3,p{margin-top:0}h1{font-family:var(--font-display);font-size:clamp(58px,8vw,100px);line-height:.91;letter-spacing:-1px;text-transform:uppercase;margin:22px 0}h1 span{color:var(--lime);display:block}.hero-copy{max-width:470px;color:#c0cbc3;font-size:16px;margin-bottom:32px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}.hero-note{margin-top:54px;display:flex;align-items:center;gap:12px;color:#b5c1b8;font-size:12px}.pulse{width:8px;height:8px;background:var(--lime);border-radius:50%;box-shadow:0 0 0 6px rgba(25,199,121,.12)}
+    .section{padding:105px 0}.section-head{max-width:650px;margin-bottom:42px}.section-head h2{font-family:var(--font-display);font-size:clamp(42px,5vw,62px);line-height:.98;text-transform:uppercase;margin:15px 0}.section-head h2 span{color:var(--lime)}.section-head p{color:var(--muted);max-width:540px;margin-bottom:0}
     .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
-    .about-visual{min-height:430px;position:relative;border-radius:14px;overflow:hidden;background:linear-gradient(0deg,rgba(7,17,13,.55),transparent),url("https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=1100&q=85") center/cover}
-    .about-visual:before{content:"";position:absolute;inset:16px;border:1px solid rgba(255,255,255,.25);border-radius:9px}
-    .about-stamp{position:absolute;bottom:30px;left:30px;background:rgba(7,17,13,.88);border:1px solid rgba(25,199,121,.35);padding:16px 20px;border-radius:9px}
-    .about-stamp strong{font-family:var(--font-display);font-size:25px;display:block;color:var(--lime);line-height:1}
-    .about-stamp small{font-size:10px;letter-spacing:1.5px;color:#c2cec5;text-transform:uppercase}
-    .about-copy h2{font-family:var(--font-display);font-size:clamp(42px,5vw,60px);line-height:.98;text-transform:uppercase;margin:15px 0 20px}
-    .about-copy h2 span{color:var(--lime)}
-    .about-copy p{color:var(--muted)}
-    .feature-list{display:grid;grid-template-columns:1fr 1fr;gap:17px;margin-top:28px}
-    .feature{display:flex;align-items:center;gap:10px;color:#dce5de;font-size:13px}
-    .check{width:22px;height:22px;border-radius:6px;background:rgba(25,199,121,.12);color:var(--lime);display:grid;place-items:center;font-size:13px}
-    .services{background:linear-gradient(180deg,rgba(16,27,21,.55),rgba(7,17,13,.1));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-    .info-card{background:linear-gradient(145deg,#14221a,#0d1711);border:1px solid var(--line);border-radius:12px;padding:28px;min-height:225px;position:relative;overflow:hidden;transition:transform .3s,border-color .3s}
-    .info-card:hover{transform:translateY(-7px);border-color:rgba(25,199,121,.5)}
-    .card-number{font-family:var(--font-display);font-size:13px;color:var(--lime);letter-spacing:1px}
-    .card-icon{width:47px;height:47px;border:1px solid rgba(25,199,121,.28);background:rgba(25,199,121,.08);border-radius:11px;display:grid;place-items:center;color:var(--lime);font-size:22px;margin:20px 0}
-    .info-card h3{font-family:var(--font-display);font-size:26px;text-transform:uppercase;margin:0 0 8px}
-    .info-card p{color:var(--muted);font-size:13px;margin:0}
-    .catalog-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-    .catalog-card{padding:30px;border:1px solid var(--line);border-radius:12px;background:var(--surface);display:flex;align-items:center;gap:22px;min-height:185px}
-    .catalog-art{flex:0 0 100px;height:120px;border-radius:9px;background:linear-gradient(145deg,#1d3528,#0b1710);display:grid;place-items:center;color:var(--lime);font-size:40px}
-    .catalog-card h3{font-family:var(--font-display);font-size:26px;text-transform:uppercase;margin:0 0 5px}
-    .catalog-card p{font-size:13px;color:var(--muted);margin:0 0 12px}
-    .text-link{color:var(--lime);font-size:12px;font-weight:700}
-    .contact{padding:85px 0;background:linear-gradient(110deg,#0d2b1b,#087a45);position:relative;overflow:hidden}
-    .contact:after{content:"GM";position:absolute;right:4%;bottom:-100px;font-family:var(--font-display);font-weight:800;font-size:330px;color:rgba(255,255,255,.045);line-height:1}
-    .contact-inner{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:35px}
-    .contact h2{font-family:var(--font-display);font-size:clamp(42px,5vw,62px);line-height:.95;text-transform:uppercase;margin:13px 0}
-    .contact p{color:#d1e8da;margin:0}
-    .contact .eyebrow{color:#c3ffdf}
-    .contact .eyebrow:before{background:#c3ffdf}
-    .contact .button{background:#f4fff8;color:#06351d}
-    footer{padding:35px 0;background:#050c08}
-    .footer-row{display:flex;align-items:center;justify-content:space-between;gap:25px}
-    .footer-copy{color:#829087;font-size:11px}
-    .social{display:flex;gap:17px;color:#c4d0c7;font-size:12px}
-    .social a:hover{color:var(--lime)}
-    .reveal{opacity:0;transform:translateY(25px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
-    .reveal.visible{opacity:1;transform:translateY(0)}
-    .delay-1{transition-delay:.12s}.delay-2{transition-delay:.22s}.delay-3{transition-delay:.32s}
-    .whatsapp-float{position:fixed;right:24px;bottom:24px;z-index:30;width:57px;height:57px;border-radius:50%;display:grid;place-items:center;background:#20c979;color:#042112;font-size:25px;box-shadow:0 8px 30px rgba(0,0,0,.4);transition:transform .25s}
-    .whatsapp-float:hover{transform:translateY(-5px) scale(1.04)}
-    @media(max-width:800px){.nav-links{display:none;position:absolute;top:78px;left:0;right:0;background:#0b1710;padding:22px;width:100%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:18px}.nav-links.open{display:flex}.nav>.button{display:none}.menu-toggle{display:block}.hero{min-height:600px}.hero-image{background-position:center,center,62% center}.about-grid{grid-template-columns:1fr;gap:35px}.about-visual{min-height:340px}.cards{grid-template-columns:1fr 1fr}.contact-inner{align-items:flex-start;flex-direction:column}}
-    @media(max-width:560px){.container{width:min(100% - 32px,1160px)}.nav{height:68px}.brand{font-size:24px}.nav-links{top:68px}.hero{min-height:590px}.hero-content{padding:85px 0 95px}.hero-image{background-image:linear-gradient(90deg,rgba(7,17,13,.95),rgba(7,17,13,.72)),linear-gradient(0deg,#07110d 0%,transparent 40%),url("https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=1200&q=80")}.hero-copy{font-size:14px}.section{padding:75px 0}.cards,.catalog-grid{grid-template-columns:1fr}.info-card{min-height:195px}.catalog-card{padding:20px;gap:16px}.catalog-art{flex-basis:82px;height:105px}.feature-list{grid-template-columns:1fr}.footer-row{align-items:flex-start;flex-direction:column}.whatsapp-float{right:16px;bottom:16px;width:52px;height:52px}}
+    .about-visual{min-height:500px;position:relative;border-radius:14px;overflow:hidden;background:#101b15;border:1px solid rgba(25,199,121,.22);box-shadow:0 24px 70px rgba(0,0,0,.3)}
+    .about-visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 25%}
+    .about-visual:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(0deg,rgba(7,17,13,.8),transparent);pointer-events:none}
+    .about-visual:before{content:"";position:absolute;z-index:1;inset:16px;border:1px solid rgba(255,255,255,.25);border-radius:9px;pointer-events:none}
+    .about-stamp{position:absolute;z-index:2;bottom:30px;left:30px;background:rgba(7,17,13,.88);border:1px solid rgba(25,199,121,.35);padding:16px 20px;border-radius:9px}.about-stamp strong{font-family:var(--font-display);font-size:25px;display:block;color:var(--lime);line-height:1}.about-stamp small{font-size:10px;letter-spacing:1.5px;color:#c2cec5;text-transform:uppercase}
+    .about-copy h2{font-family:var(--font-display);font-size:clamp(42px,5vw,60px);line-height:.98;text-transform:uppercase;margin:15px 0 20px}.about-copy h2 span{color:var(--lime)}.about-copy p{color:var(--muted)}
+    .feature-list{display:grid;grid-template-columns:1fr 1fr;gap:17px;margin-top:28px}.feature{display:flex;align-items:center;gap:10px;color:#dce5de;font-size:13px}.check{width:22px;height:22px;border-radius:6px;background:rgba(25,199,121,.12);color:var(--lime);display:grid;place-items:center;font-size:13px}
+    .services{background:linear-gradient(180deg,rgba(16,27,21,.55),rgba(7,17,13,.1));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.info-card{background:linear-gradient(145deg,#14221a,#0d1711);border:1px solid var(--line);border-radius:12px;padding:28px;min-height:225px;position:relative;overflow:hidden;transition:transform .3s,border-color .3s}.info-card:hover{transform:translateY(-7px);border-color:rgba(25,199,121,.5)}.card-number{font-family:var(--font-display);font-size:13px;color:var(--lime);letter-spacing:1px}.card-icon{width:47px;height:47px;border:1px solid rgba(25,199,121,.28);background:rgba(25,199,121,.08);border-radius:11px;display:grid;place-items:center;color:var(--lime);font-size:22px;margin:20px 0}.info-card h3{font-family:var(--font-display);font-size:26px;text-transform:uppercase;margin:0 0 8px}.info-card p{color:var(--muted);font-size:13px;margin:0}
+    .catalog-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.catalog-card{padding:30px;border:1px solid var(--line);border-radius:12px;background:var(--surface);display:flex;align-items:center;gap:22px;min-height:185px}.catalog-art{flex:0 0 100px;height:120px;border-radius:9px;background:linear-gradient(145deg,#1d3528,#0b1710);display:grid;place-items:center;color:var(--lime);font-size:40px}.catalog-card h3{font-family:var(--font-display);font-size:26px;text-transform:uppercase;margin:0 0 5px}.catalog-card p{font-size:13px;color:var(--muted);margin:0 0 12px}.text-link{color:var(--lime);font-size:12px;font-weight:700}
+    .contact{padding:85px 0;background:linear-gradient(110deg,#0d2b1b,#087a45);position:relative;overflow:hidden}.contact:after{content:"GM";position:absolute;right:4%;bottom:-100px;font-family:var(--font-display);font-weight:800;font-size:330px;color:rgba(255,255,255,.045);line-height:1}.contact-inner{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:35px}.contact h2{font-family:var(--font-display);font-size:clamp(42px,5vw,62px);line-height:.95;text-transform:uppercase;margin:13px 0}.contact p{color:#d1e8da;margin:0}.contact .eyebrow{color:#c3ffdf}.contact .eyebrow:before{background:#c3ffdf}.contact .button{background:#f4fff8;color:#06351d}
+    footer{padding:35px 0;background:#050c08}.footer-row{display:flex;align-items:center;justify-content:space-between;gap:25px}.footer-copy{color:#829087;font-size:11px}.social{display:flex;gap:17px;color:#c4d0c7;font-size:12px}.social a:hover{color:var(--lime)}
+    .reveal{opacity:0;transform:translateY(25px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}.reveal.visible{opacity:1;transform:translateY(0)}.delay-1{transition-delay:.12s}.delay-2{transition-delay:.22s}.delay-3{transition-delay:.32s}
+    .whatsapp-float{position:fixed;right:24px;bottom:24px;z-index:30;width:57px;height:57px;border-radius:50%;display:grid;place-items:center;background:#20c979;color:#042112;font-size:25px;box-shadow:0 8px 30px rgba(0,0,0,.4);transition:transform .25s}.whatsapp-float:hover{transform:translateY(-5px) scale(1.04)}
+    @media(max-width:800px){.nav-links{display:none;position:absolute;top:78px;left:0;right:0;background:#0b1710;padding:22px;width:100%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:18px}.nav-links.open{display:flex}.nav>.button{display:none}.menu-toggle{display:block}.hero{min-height:600px}.hero-image{background-position:center,center,62% center}.about-grid{grid-template-columns:1fr;gap:35px}.about-visual{min-height:440px}.cards{grid-template-columns:1fr 1fr}.contact-inner{align-items:flex-start;flex-direction:column}}
+    @media(max-width:560px){.container{width:min(100% - 32px,1160px)}.nav{height:68px}.brand{font-size:24px}.nav-links{top:68px}.hero{min-height:590px}.hero-content{padding:85px 0 95px}.hero-image{background-image:linear-gradient(90deg,rgba(7,17,13,.95),rgba(7,17,13,.72)),linear-gradient(0deg,#07110d 0%,transparent 40%),url("https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=1200&q=80")}.hero-copy{font-size:14px}.section{padding:75px 0}.cards,.catalog-grid{grid-template-columns:1fr}.info-card{min-height:195px}.catalog-card{padding:20px;gap:16px}.catalog-art{flex-basis:82px;height:105px}.feature-list{grid-template-columns:1fr}.footer-row{align-items:flex-start;flex-direction:column}.whatsapp-float{right:16px;bottom:16px;width:52px;height:52px}.about-visual{min-height:410px}}
     @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
   </style>
 </head>
 <body>
   <div class="topline"></div>
-  <header>
-    <div class="container nav">
-      <a class="brand" href="#inicio" aria-label="Genio Motos - início"><span class="brand-mark">G</span><span>GENIO <em>MOTOS</em></span></a>
-      <nav class="nav-links" id="navLinks" aria-label="Navegação principal">
-        <a href="#inicio">Início</a><a href="#sobre">A oficina</a><a href="#servicos">Serviços</a><a href="#oleos">Óleos</a><a href="#contato">Contato</a>
-      </nav>
-      <a class="button button-primary" data-whatsapp href="#">Fale pelo WhatsApp <span>↗</span></a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
-    </div>
-  </header>
-
+  <header><div class="container nav">
+    <a class="brand" href="#inicio" aria-label="Genio Motos - início"><span class="brand-mark">G</span><span>GENIO <em>MOTOS</em></span></a>
+    <nav class="nav-links" id="navLinks" aria-label="Navegação principal"><a href="#inicio">Início</a><a href="#sobre">A oficina</a><a href="#servicos">Serviços</a><a href="#oleos">Óleos</a><a href="#contato">Contato</a></nav>
+    <a class="button button-primary" data-whatsapp href="#">Fale pelo WhatsApp <span>↗</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+  </div></header>
   <main>
-    <section class="hero" id="inicio">
-      <div class="hero-image"></div>
-      <div class="container">
-        <div class="hero-content">
-          <div class="eyebrow reveal">GENIO MOTOS · CUIDADO EM DUAS RODAS</div>
-          <h1 class="reveal delay-1">Sua moto.<br><span>Nosso cuidado.</span></h1>
-          <p class="hero-copy reveal delay-2">O cuidado que sua moto merece começa com um bom atendimento. Conheça a Genio Motos e fale com a gente para consultar serviços e produtos.</p>
-          <div class="hero-actions reveal delay-3">
-            <a class="button button-primary" data-whatsapp href="#">Chamar no WhatsApp <span>↗</span></a>
-            <a class="button button-outline" href="#servicos">Conhecer a oficina</a>
-          </div>
-          <div class="hero-note reveal delay-3"><span class="pulse"></span> Atendimento direto e sem complicação</div>
-        </div>
+    <section class="hero" id="inicio"><div class="hero-image"></div><div class="container"><div class="hero-content">
+      <div class="eyebrow reveal">GENIO MOTOS · CUIDADO EM DUAS RODAS</div>
+      <h1 class="reveal delay-1">Sua moto.<br><span>Nosso cuidado.</span></h1>
+      <p class="hero-copy reveal delay-2">O cuidado que sua moto merece começa com um bom atendimento. Conheça a Genio Motos e fale com a gente para consultar serviços e produtos.</p>
+      <div class="hero-actions reveal delay-3"><a class="button button-primary" data-whatsapp href="#">Chamar no WhatsApp <span>↗</span></a><a class="button button-outline" href="#servicos">Conhecer a oficina</a></div>
+      <div class="hero-note reveal delay-3"><span class="pulse"></span> Atendimento direto e sem complicação</div>
+    </div></div></section>
+    <section class="section" id="sobre"><div class="container about-grid">
+      <div class="about-visual reveal"><img src="assets/tio-genio-motos.png" alt="Responsável pela Genio Motos usando a camisa da oficina" loading="lazy"><div class="about-stamp"><strong>GENIO MOTOS</strong><small>Paixão por duas rodas</small></div></div>
+      <div class="about-copy reveal delay-1"><div class="eyebrow">QUEM SOMOS</div><h2>Quem cuida<br>da sua moto<br>com <span>atenção.</span></h2>
+        <p>Por trás da Genio Motos está gente de verdade, que gosta de motocicletas e valoriza o atendimento próximo. Aqui, cada cliente é recebido com atenção e conversa direta.</p>
+        <div class="feature-list"><div class="feature"><span class="check">✓</span> Atendimento próximo</div><div class="feature"><span class="check">✓</span> Contato fácil</div><div class="feature"><span class="check">✓</span> Serviços sob consulta</div><div class="feature"><span class="check">✓</span> Óleos e produtos</div></div>
       </div>
-    </section>
-
-    <section class="section" id="sobre">
-      <div class="container about-grid">
-        <div class="about-visual reveal"><div class="about-stamp"><strong>GENIO MOTOS</strong><small>Paixão por duas rodas</small></div></div>
-        <div class="about-copy reveal delay-1">
-          <div class="eyebrow">QUEM SOMOS</div>
-          <h2>Mais atenção<br>em cada <span>detalhe.</span></h2>
-          <p>A Genio Motos está aqui para ajudar você a cuidar da sua motocicleta. Entre em contato, tire suas dúvidas e consulte os serviços e produtos disponíveis.</p>
-          <div class="feature-list">
-            <div class="feature"><span class="check">✓</span> Atendimento próximo</div>
-            <div class="feature"><span class="check">✓</span> Contato fácil</div>
-            <div class="feature"><span class="check">✓</span> Serviços sob consulta</div>
-            <div class="feature"><span class="check">✓</span> Óleos e produtos</div>
-          </div>
-        </div>
+    </div></section>
+    <section class="section services" id="servicos"><div class="container">
+      <div class="section-head reveal"><div class="eyebrow">O QUE VOCÊ ENCONTRA</div><h2>Serviços para<br><span>sua rotina.</span></h2><p>Estamos organizando a lista de serviços da Genio Motos. Chame no WhatsApp para consultar o atendimento e os valores disponíveis.</p></div>
+      <div class="cards">
+        <article class="info-card reveal"><div class="card-number">01 / ATENDIMENTO</div><div class="card-icon">⌁</div><h3>Serviços da oficina</h3><p>Consulte os serviços disponíveis diretamente com a equipe.</p></article>
+        <article class="info-card reveal delay-1"><div class="card-number">02 / PRODUTOS</div><div class="card-icon">◈</div><h3>Óleos e lubrificantes</h3><p>Consulte marcas, especificações, disponibilidade e valores.</p></article>
+        <article class="info-card reveal delay-2"><div class="card-number">03 / CONTATO</div><div class="card-icon">↗</div><h3>Fale com a gente</h3><p>Tire dúvidas e peça informações pelo WhatsApp.</p></article>
       </div>
-    </section>
-
-    <section class="section services" id="servicos">
-      <div class="container">
-        <div class="section-head reveal">
-          <div class="eyebrow">O QUE VOCÊ ENCONTRA</div>
-          <h2>Serviços para<br><span>sua rotina.</span></h2>
-          <p>Estamos organizando a lista de serviços da Genio Motos. Chame no WhatsApp para consultar o atendimento e os valores disponíveis.</p>
-        </div>
-        <div class="cards">
-          <article class="info-card reveal"><div class="card-number">01 / ATENDIMENTO</div><div class="card-icon">⌁</div><h3>Serviços da oficina</h3><p>Consulte os serviços disponíveis diretamente com a equipe.</p></article>
-          <article class="info-card reveal delay-1"><div class="card-number">02 / PRODUTOS</div><div class="card-icon">◈</div><h3>Óleos e lubrificantes</h3><p>Consulte marcas, especificações, disponibilidade e valores.</p></article>
-          <article class="info-card reveal delay-2"><div class="card-number">03 / CONTATO</div><div class="card-icon">↗</div><h3>Fale com a gente</h3><p>Tire dúvidas e peça informações pelo WhatsApp.</p></article>
-        </div>
+    </div></section>
+    <section class="section" id="oleos"><div class="container">
+      <div class="section-head reveal"><div class="eyebrow">CATÁLOGO</div><h2>Óleos e <span>produtos.</span></h2><p>Em breve, você poderá consultar aqui os produtos disponíveis e seus respectivos preços. Por enquanto, peça as informações diretamente pelo WhatsApp.</p></div>
+      <div class="catalog-grid">
+        <article class="catalog-card reveal"><div class="catalog-art">◈</div><div><h3>Óleos para motos</h3><p>Consulte marcas, viscosidades e valores disponíveis.</p><a class="text-link" data-whatsapp href="#">CONSULTAR PELO WHATSAPP ↗</a></div></article>
+        <article class="catalog-card reveal delay-1"><div class="catalog-art">✳</div><div><h3>Outros produtos</h3><p>Consulte a disponibilidade de outros itens da oficina.</p><a class="text-link" data-whatsapp href="#">CONSULTAR PELO WHATSAPP ↗</a></div></article>
       </div>
-    </section>
-
-    <section class="section" id="oleos">
-      <div class="container">
-        <div class="section-head reveal">
-          <div class="eyebrow">CATÁLOGO</div>
-          <h2>Óleos e <span>produtos.</span></h2>
-          <p>Em breve, você poderá consultar aqui os produtos disponíveis e seus respectivos preços. Por enquanto, peça as informações diretamente pelo WhatsApp.</p>
-        </div>
-        <div class="catalog-grid">
-          <article class="catalog-card reveal"><div class="catalog-art">◈</div><div><h3>Óleos para motos</h3><p>Consulte marcas, viscosidades e valores disponíveis.</p><a class="text-link" data-whatsapp href="#">CONSULTAR PELO WHATSAPP ↗</a></div></article>
-          <article class="catalog-card reveal delay-1"><div class="catalog-art">✳</div><div><h3>Outros produtos</h3><p>Consulte a disponibilidade de outros itens da oficina.</p><a class="text-link" data-whatsapp href="#">CONSULTAR PELO WHATSAPP ↗</a></div></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact" id="contato">
-      <div class="container contact-inner">
-        <div class="reveal"><div class="eyebrow">VAMOS CONVERSAR?</div><h2>Precisa de informação?<br>Chama a Genio.</h2><p>Fale com a gente pelo WhatsApp e consulte serviços e produtos.</p></div>
-        <a class="button reveal delay-1" data-whatsapp href="#">Conversar pelo WhatsApp <span>↗</span></a>
-      </div>
-    </section>
+    </div></section>
+    <section class="contact" id="contato"><div class="container contact-inner">
+      <div class="reveal"><div class="eyebrow">VAMOS CONVERSAR?</div><h2>Precisa de informação?<br>Chama a Genio.</h2><p>Fale com a gente pelo WhatsApp e consulte serviços e produtos.</p></div>
+      <a class="button reveal delay-1" data-whatsapp href="#">Conversar pelo WhatsApp <span>↗</span></a>
+    </div></section>
   </main>
-
-  <footer>
-    <div class="container footer-row">
-      <a class="brand" href="#inicio"><span class="brand-mark">G</span><span>GENIO <em style="color:var(--lime);font-style:normal">MOTOS</em></span></a>
-      <div class="social"><a data-instagram href="#" target="_blank" rel="noreferrer">Instagram ↗</a><a data-whatsapp href="#">WhatsApp ↗</a></div>
-      <div class="footer-copy">© <span id="year"></span> Genio Motos. Todos os direitos reservados.</div>
-    </div>
-  </footer>
-
+  <footer><div class="container footer-row">
+    <a class="brand" href="#inicio"><span class="brand-mark">G</span><span>GENIO <em style="color:var(--lime);font-style:normal">MOTOS</em></span></a>
+    <div class="social"><a data-instagram href="#" target="_blank" rel="noreferrer">Instagram ↗</a><a data-whatsapp href="#">WhatsApp ↗</a></div>
+    <div class="footer-copy">© <span id="year"></span> Genio Motos. Todos os direitos reservados.</div>
+  </div></footer>
   <a class="whatsapp-float" data-whatsapp href="#" aria-label="Fale com a Genio Motos pelo WhatsApp" title="Fale pelo WhatsApp">◔</a>
-
   <script>
-    // Dados de contato: atualize aqui quando a oficina fornecer os perfis oficiais.
-    const CONTACT = {
-      whatsapp: "558497030554",
-      instagram: "https://www.instagram.com/anna.oliveira99/"
-    };
+    const CONTACT = { whatsapp: "558497030554", instagram: "https://www.instagram.com/anna.oliveira99/" };
     const whatsappUrl = "https://wa.me/" + CONTACT.whatsapp + "?text=" + encodeURIComponent("Olá! Gostaria de informações sobre a Genio Motos.");
     document.querySelectorAll("[data-whatsapp]").forEach(link => link.href = whatsappUrl);
     document.querySelectorAll("[data-instagram]").forEach(link => link.href = CONTACT.instagram);
     document.getElementById("year").textContent = new Date().getFullYear();
-
-    const menuToggle = document.getElementById("menuToggle");
-    const navLinks = document.getElementById("navLinks");
-    menuToggle.addEventListener("click", () => {
-      const isOpen = navLinks.classList.toggle("open");
-      menuToggle.setAttribute("aria-expanded", String(isOpen));
-      menuToggle.textContent = isOpen ? "×" : "☰";
-    });
-    navLinks.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
-      navLinks.classList.remove("open");
-      menuToggle.setAttribute("aria-expanded", "false");
-      menuToggle.textContent = "☰";
-    }));
-
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("visible");
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.14 });
+    const menuToggle = document.getElementById("menuToggle"), navLinks = document.getElementById("navLinks");
+    menuToggle.addEventListener("click", () => { const isOpen = navLinks.classList.toggle("open"); menuToggle.setAttribute("aria-expanded", String(isOpen)); menuToggle.textContent = isOpen ? "×" : "☰"; });
+    navLinks.querySelectorAll("a").forEach(link => link.addEventListener("click", () => { navLinks.classList.remove("open"); menuToggle.setAttribute("aria-expanded", "false"); menuToggle.textContent = "☰"; }));
+    const observer = new IntersectionObserver(entries => { entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add("visible"); observer.unobserve(entry.target); } }); }, { threshold: 0.14 });
     document.querySelectorAll(".reveal").forEach(element => observer.observe(element));
   </script>
 </body>
