@@ -93,6 +93,15 @@
     @media(max-width:800px){.nav-links{display:none;position:absolute;top:78px;left:0;right:0;background:#0b1710;padding:22px;width:100%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:18px}.nav-links.open{display:flex}.nav>.button{display:none}.menu-toggle{display:block}.hero{min-height:600px}.hero-image{background-position:center,center,62% center}.about-grid{grid-template-columns:1fr;gap:35px}.about-visual{min-height:440px}.cards{grid-template-columns:1fr 1fr}.contact-inner{align-items:flex-start;flex-direction:column}}
     @media(max-width:560px){.container{width:min(100% - 32px,1160px)}.nav{height:68px}.brand{font-size:24px}.nav-links{top:68px}.hero{min-height:590px}.hero-content{padding:85px 0 95px}.hero-image{background-image:linear-gradient(90deg,rgba(7,17,13,.95),rgba(7,17,13,.72)),linear-gradient(0deg,#07110d 0%,transparent 40%),url("https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=1200&q=80")}.hero-copy{font-size:14px}.section{padding:75px 0}.cards,.catalog-grid{grid-template-columns:1fr}.info-card{min-height:195px}.catalog-card{padding:20px;gap:16px}.catalog-art{flex-basis:82px;height:105px}.feature-list{grid-template-columns:1fr}.footer-row{align-items:flex-start;flex-direction:column}.whatsapp-float{right:16px;bottom:16px;width:52px;height:52px}.about-visual{min-height:410px}}
 
+    /* Onda verde de entrada ao abrir a página */
+    .intro-wave{position:fixed;inset:0;z-index:1000;pointer-events:none;overflow:hidden;animation:intro-wave-cleanup 1.45s ease 0s forwards}
+    .intro-wave svg{position:absolute;top:0;left:0;width:160vw;height:100%;min-height:100vh;transform:translateX(-160vw);animation:intro-wave-sweep 1.35s cubic-bezier(.76,0,.24,1) .05s forwards}
+    .intro-wave path{fill:#087a45}
+    .intro-wave path.wave-highlight{fill:#19c779;opacity:.72}
+    @keyframes intro-wave-sweep{0%{transform:translateX(-160vw)}45%{transform:translateX(-35vw)}100%{transform:translateX(160vw)}}
+    @keyframes intro-wave-cleanup{0%,88%{visibility:visible}100%{visibility:hidden}}
+    @media(prefers-reduced-motion:reduce){.intro-wave{display:none}}
+
     /* Assistente de atendimento */
     .assistant-launcher{position:fixed;right:24px;bottom:94px;z-index:31;display:flex;align-items:center;gap:10px;border:1px solid rgba(25,199,121,.55);border-radius:999px;padding:12px 17px;background:#14251b;color:#effff5;font-size:13px;font-weight:700;box-shadow:0 10px 32px rgba(0,0,0,.4);cursor:pointer;transition:transform .2s,border-color .2s}
     .assistant-launcher:hover{transform:translateY(-3px);border-color:var(--lime)}
@@ -124,6 +133,12 @@
   </style>
 </head>
 <body>
+  <div class="intro-wave" aria-hidden="true">
+    <svg viewBox="0 0 1600 900" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0 0H1420C1330 105 1510 190 1395 295C1280 400 1515 495 1390 600C1265 705 1485 800 1380 900H0Z"/>
+      <path class="wave-highlight" d="M0 0H1300C1225 120 1400 205 1280 320C1160 435 1400 520 1270 640C1140 760 1360 820 1260 900H0Z"/>
+    </svg>
+  </div>
   <div class="topline"></div>
   <header><div class="container nav">
     <a class="brand" href="#inicio" aria-label="Genio Motos - início"><span class="brand-mark">G</span><span>GENIO <em>MOTOS</em></span></a>
