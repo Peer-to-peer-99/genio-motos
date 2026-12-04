@@ -45,7 +45,7 @@
     .about-copy h2{font-family:var(--font-display);font-size:clamp(42px,5vw,60px);line-height:.98;text-transform:uppercase;margin:15px 0 20px}.about-copy h2 span{color:var(--lime)}.about-copy p{color:var(--muted)}
     .feature-list{display:grid;grid-template-columns:1fr 1fr;gap:17px;margin-top:28px}.feature{display:flex;align-items:center;gap:10px;color:#dce5de;font-size:13px}.check{width:22px;height:22px;border-radius:6px;background:rgba(25,199,121,.12);color:var(--lime);display:grid;place-items:center;font-size:13px}
     .services{background:linear-gradient(180deg,rgba(16,27,21,.55),rgba(7,17,13,.1));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.info-card{background:linear-gradient(145deg,#14221a,#0d1711);border:1px solid var(--line);border-radius:12px;padding:28px;min-height:225px;position:relative;overflow:hidden;transition:transform .3s,border-color .3s}.info-card:hover{transform:translateY(-7px);border-color:rgba(25,199,121,.5)}.card-number{font-family:var(--font-display);font-size:13px;color:var(--lime);letter-spacing:1px}.card-icon{width:47px;height:47px;border:1px solid rgba(25,199,121,.28);background:rgba(25,199,121,.08);border-radius:11px;display:grid;place-items:center;color:var(--lime);font-size:22px;margin:20px 0}.info-card h3{font-family:var(--font-display);font-size:26px;text-transform:uppercase;margin:0 0 8px}.info-card p{color:var(--muted);font-size:13px;margin:0}
-    .catalog-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.catalog-card{padding:30px;border:1px solid var(--line);border-radius:12px;background:var(--surface);display:flex;align-items:center;gap:22px;min-height:185px}.catalog-art{flex:0 0 100px;height:120px;border-radius:9px;background:linear-gradient(145deg,#1d3528,#0b1710);display:grid;place-items:center;color:var(--lime);font-size:40px}.catalog-card h3{font-family:var(--font-display);font-size:26px;text-transform:uppercase;margin:0 0 5px}.catalog-card p{font-size:13px;color:var(--muted);margin:0 0 12px}.text-link{color:var(--lime);font-size:12px;font-weight:700}
+    .catalog-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.catalog-card{padding:30px;border:1px solid var(--line);border-radius:12px;background:var(--surface);display:flex;align-items:center;gap:22px;min-height:185px}.catalog-art{flex:0 0 100px;height:120px;border-radius:9px;background:linear-gradient(145deg,#1d3528,#0b1710);display:grid;place-items:center;color:var(--lime);font-size:40px}.catalog-card h3{font-family:var(--font-display);font-size:26px;text-transform:uppercase;margin:0 0 5px}.catalog-card p{font-size:13px;color:var(--muted);margin:0 0 12px}.text-link{color:var(--lime);font-size:12px;font-weight:700;display:inline-block;margin-top:8px}.catalog-price{display:block;color:#e5eee7;font-size:12px;margin:0 0 5px}
 
 
     .booking-section{background:radial-gradient(ellipse at 85% 20%,rgba(25,199,121,.08),transparent 40%),#09130d;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -121,9 +121,9 @@
     <section class="section services" id="servicos"><div class="container">
       <div class="section-head reveal"><div class="eyebrow">O QUE VOCÊ ENCONTRA</div><h2>Serviços para<br><span>sua rotina.</span></h2><p>Estamos organizando a lista de serviços da Genio Motos. Chame no WhatsApp para consultar o atendimento e os valores disponíveis.</p></div>
       <div class="cards">
-        <article class="info-card reveal"><div class="card-number">01 / ATENDIMENTO</div><div class="card-icon">⌁</div><h3>Serviços da oficina</h3><p>Consulte os serviços disponíveis diretamente com a equipe.</p></article>
-        <article class="info-card reveal delay-1"><div class="card-number">02 / PRODUTOS</div><div class="card-icon">◈</div><h3>Óleos e lubrificantes</h3><p>Consulte marcas, especificações, disponibilidade e valores.</p></article>
-        <article class="info-card reveal delay-2"><div class="card-number">03 / CONTATO</div><div class="card-icon">↗</div><h3>Fale com a gente</h3><p>Tire dúvidas e peça informações pelo WhatsApp.</p></article>
+        <article class="info-card reveal"><div class="card-number">01 / MANUTENÇÃO</div><div class="card-icon">⌁</div><h3>Manutenção e reparos</h3><p>Conte o que sua moto precisa e consulte a disponibilidade do serviço e o valor.</p><a class="text-link" data-whatsapp-message="Olá! Gostaria de consultar sobre manutenção ou reparo para minha moto." href="#">CONSULTAR PELO WHATSAPP ↗</a></article>
+        <article class="info-card reveal delay-1"><div class="card-number">02 / TROCA DE ÓLEO</div><div class="card-icon">◈</div><h3>Troca de óleo</h3><p>Consulte as opções de óleo, a especificação indicada para sua moto e o valor.</p><a class="text-link" data-whatsapp-message="Olá! Gostaria de consultar sobre troca de óleo para minha moto." href="#">CONSULTAR PELO WHATSAPP ↗</a></article>
+        <article class="info-card reveal delay-2"><div class="card-number">03 / REVISÃO</div><div class="card-icon">⚙</div><h3>Revisão</h3><p>Converse com a oficina para explicar o que precisa ser verificado na sua moto.</p><a class="text-link" data-whatsapp-message="Olá! Gostaria de consultar sobre uma revisão para minha moto." href="#">CONSULTAR PELO WHATSAPP ↗</a></article>
       </div>
     </div></section>
 
@@ -154,8 +154,8 @@
     <section class="section" id="oleos"><div class="container">
       <div class="section-head reveal"><div class="eyebrow">CATÁLOGO</div><h2>Óleos e <span>produtos.</span></h2><p>Em breve, você poderá consultar aqui os produtos disponíveis e seus respectivos preços. Por enquanto, peça as informações diretamente pelo WhatsApp.</p></div>
       <div class="catalog-grid">
-        <article class="catalog-card reveal"><div class="catalog-art">◈</div><div><h3>Óleos para motos</h3><p>Consulte marcas, viscosidades e valores disponíveis.</p><a class="text-link" data-whatsapp href="#">CONSULTAR PELO WHATSAPP ↗</a></div></article>
-        <article class="catalog-card reveal delay-1"><div class="catalog-art">✳</div><div><h3>Outros produtos</h3><p>Consulte a disponibilidade de outros itens da oficina.</p><a class="text-link" data-whatsapp href="#">CONSULTAR PELO WHATSAPP ↗</a></div></article>
+        <article class="catalog-card reveal"><div class="catalog-art">◈</div><div><h3>Óleos para motos</h3><p>Consulte marcas, viscosidades, indicação para sua moto e disponibilidade.</p><strong class="catalog-price">Preço sob consulta</strong><a class="text-link" data-whatsapp-message="Olá! Gostaria de consultar os óleos para motos disponíveis e seus preços." href="#">CONSULTAR ÓLEOS ↗</a></div></article>
+        <article class="catalog-card reveal delay-1"><div class="catalog-art">✳</div><div><h3>Outros produtos</h3><p>Fale com a oficina para saber quais produtos estão disponíveis no momento.</p><strong class="catalog-price">Preço sob consulta</strong><a class="text-link" data-whatsapp-message="Olá! Gostaria de saber quais produtos estão disponíveis e seus preços." href="#">CONSULTAR PRODUTOS ↗</a></div></article>
       </div>
     </div></section>
 
@@ -191,6 +191,10 @@
     const CONTACT = { whatsapp: "558497030554", instagram: "https://www.instagram.com/anna.oliveira99/" };
     const whatsappUrl = "https://wa.me/" + CONTACT.whatsapp + "?text=" + encodeURIComponent("Olá! Gostaria de informações sobre a Genio Motos.");
     document.querySelectorAll("[data-whatsapp]").forEach(link => link.href = whatsappUrl);
+    document.querySelectorAll("[data-whatsapp-message]").forEach(link => {
+      const message = link.dataset.whatsappMessage;
+      link.href = "https://wa.me/" + CONTACT.whatsapp + "?text=" + encodeURIComponent(message);
+    });
     document.querySelectorAll("[data-instagram]").forEach(link => link.href = CONTACT.instagram);
     document.getElementById("year").textContent = new Date().getFullYear();
     const menuToggle = document.getElementById("menuToggle"), navLinks = document.getElementById("navLinks");
