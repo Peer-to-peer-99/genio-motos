@@ -47,6 +47,29 @@
     .services{background:linear-gradient(180deg,rgba(16,27,21,.55),rgba(7,17,13,.1));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.info-card{background:linear-gradient(145deg,#14221a,#0d1711);border:1px solid var(--line);border-radius:12px;padding:28px;min-height:225px;position:relative;overflow:hidden;transition:transform .3s,border-color .3s}.info-card:hover{transform:translateY(-7px);border-color:rgba(25,199,121,.5)}.card-number{font-family:var(--font-display);font-size:13px;color:var(--lime);letter-spacing:1px}.card-icon{width:47px;height:47px;border:1px solid rgba(25,199,121,.28);background:rgba(25,199,121,.08);border-radius:11px;display:grid;place-items:center;color:var(--lime);font-size:22px;margin:20px 0}.info-card h3{font-family:var(--font-display);font-size:26px;text-transform:uppercase;margin:0 0 8px}.info-card p{color:var(--muted);font-size:13px;margin:0}
     .catalog-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.catalog-card{padding:30px;border:1px solid var(--line);border-radius:12px;background:var(--surface);display:flex;align-items:center;gap:22px;min-height:185px}.catalog-art{flex:0 0 100px;height:120px;border-radius:9px;background:linear-gradient(145deg,#1d3528,#0b1710);display:grid;place-items:center;color:var(--lime);font-size:40px}.catalog-card h3{font-family:var(--font-display);font-size:26px;text-transform:uppercase;margin:0 0 5px}.catalog-card p{font-size:13px;color:var(--muted);margin:0 0 12px}.text-link{color:var(--lime);font-size:12px;font-weight:700}
 
+
+    .booking-section{background:radial-gradient(ellipse at 85% 20%,rgba(25,199,121,.08),transparent 40%),#09130d;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .booking-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:38px;align-items:start}
+    .booking-intro{padding:24px 0}
+    .booking-intro h3{font-family:var(--font-display);font-size:clamp(34px,4vw,48px);line-height:.98;text-transform:uppercase;margin:16px 0}
+    .booking-intro h3 span{color:var(--lime)}
+    .booking-intro p{color:var(--muted);font-size:14px}
+    .booking-hint{display:flex;gap:12px;align-items:flex-start;margin-top:24px;padding:15px;border:1px solid rgba(25,199,121,.2);background:rgba(25,199,121,.06);border-radius:9px;color:#cbd8cf;font-size:12px}
+    .booking-hint strong{color:var(--lime)}
+    .booking-form{padding:30px;border:1px solid rgba(25,199,121,.24);border-radius:14px;background:linear-gradient(145deg,#14221a,#0b1510);box-shadow:0 24px 65px rgba(0,0,0,.22)}
+    .booking-form h3{font-family:var(--font-display);font-size:29px;text-transform:uppercase;margin:0 0 22px}
+    .booking-fields{display:grid;grid-template-columns:1fr 1fr;gap:17px}
+    .booking-field{display:flex;flex-direction:column;gap:7px}
+    .booking-field.full{grid-column:1/-1}
+    .booking-field label{font-size:11px;color:#dce5de;font-weight:700;letter-spacing:.6px}
+    .booking-field input,.booking-field select{width:100%;min-height:48px;padding:12px 13px;border-radius:7px;border:1px solid rgba(255,255,255,.15);background:#09130d;color:var(--text);font:500 13px var(--font-body);color-scheme:dark;outline:none}
+    .booking-field input:focus,.booking-field select:focus{border-color:var(--lime);box-shadow:0 0 0 3px rgba(25,199,121,.1)}
+    .booking-field input::placeholder{color:#829087}
+    .booking-submit{width:100%;margin-top:22px}
+    .booking-disclaimer{font-size:11px;color:#91a096;text-align:center;margin:13px 0 0}
+    @media(max-width:800px){.booking-layout{grid-template-columns:1fr;gap:12px}.booking-intro{padding:0}.booking-form{padding:22px}}
+    @media(max-width:560px){.booking-fields{grid-template-columns:1fr}.booking-field.full{grid-column:auto}}
+
     .location-section{background:linear-gradient(180deg,rgba(16,27,21,.55),rgba(7,17,13,.1));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
     .location-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;align-items:stretch}
     .location-card{padding:34px;border:1px solid rgba(25,199,121,.25);border-radius:14px;background:linear-gradient(145deg,#14221a,#0b1510);display:flex;flex-direction:column;justify-content:center;min-height:320px}
@@ -76,7 +99,7 @@
   <div class="topline"></div>
   <header><div class="container nav">
     <a class="brand" href="#inicio" aria-label="Genio Motos - início"><span class="brand-mark">G</span><span>GENIO <em>MOTOS</em></span></a>
-    <nav class="nav-links" id="navLinks" aria-label="Navegação principal"><a href="#inicio">Início</a><a href="#sobre">A oficina</a><a href="#servicos">Serviços</a><a href="#oleos">Óleos</a><a href="#localizacao">Localização</a><a href="#contato">Contato</a></nav>
+    <nav class="nav-links" id="navLinks" aria-label="Navegação principal"><a href="#inicio">Início</a><a href="#sobre">A oficina</a><a href="#servicos">Serviços</a><a href="#agendamento">Agendar</a><a href="#oleos">Óleos</a><a href="#localizacao">Localização</a><a href="#contato">Contato</a></nav>
     <a class="button button-primary" data-whatsapp href="#">Fale pelo WhatsApp <span>↗</span></a>
     <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
   </div></header>
@@ -85,7 +108,7 @@
       <div class="eyebrow reveal">GENIO MOTOS · CUIDADO EM DUAS RODAS</div>
       <h1 class="reveal delay-1">Sua moto.<br><span>Nosso cuidado.</span></h1>
       <p class="hero-copy reveal delay-2">O cuidado que sua moto merece começa com um bom atendimento. Conheça a Genio Motos e fale com a gente para consultar serviços e produtos.</p>
-      <div class="hero-actions reveal delay-3"><a class="button button-primary" data-whatsapp href="#">Chamar no WhatsApp <span>↗</span></a><a class="button button-outline" href="#servicos">Conhecer a oficina</a></div>
+      <div class="hero-actions reveal delay-3"><a class="button button-primary" data-whatsapp href="#">Chamar no WhatsApp <span>↗</span></a><a class="button button-outline" href="#agendamento">Agendar atendimento</a></div>
       <div class="hero-note reveal delay-3"><span class="pulse"></span> Atendimento direto e sem complicação</div>
     </div></div></section>
     <section class="section" id="sobre"><div class="container about-grid">
@@ -103,6 +126,31 @@
         <article class="info-card reveal delay-2"><div class="card-number">03 / CONTATO</div><div class="card-icon">↗</div><h3>Fale com a gente</h3><p>Tire dúvidas e peça informações pelo WhatsApp.</p></article>
       </div>
     </div></section>
+
+    <section class="section booking-section" id="agendamento"><div class="container">
+      <div class="section-head reveal"><div class="eyebrow">RESERVE UM HORÁRIO</div><h2>Vamos cuidar da <span>sua moto?</span></h2><p>Preencha seus dados e envie uma solicitação de agendamento pelo WhatsApp. A oficina confirma a disponibilidade diretamente com você.</p></div>
+      <div class="booking-layout">
+        <div class="booking-intro reveal">
+          <div class="location-pin" aria-hidden="true">◷</div>
+          <div class="eyebrow">AGENDAMENTO SIMPLES</div>
+          <h3>Você escolhe.<br><span>A gente conversa.</span></h3>
+          <p>Informe o serviço que deseja, escolha uma data e um horário de preferência. Seus dados serão organizados em uma mensagem pronta para enviar à Genio Motos.</p>
+          <div class="booking-hint"><span>ⓘ</span><div><strong>Importante:</strong> o envio é uma solicitação. O horário só fica confirmado depois que a oficina responder pelo WhatsApp.</div></div>
+        </div>
+        <form class="booking-form reveal delay-1" id="bookingForm">
+          <h3>Solicitar agendamento</h3>
+          <div class="booking-fields">
+            <div class="booking-field full"><label for="bookingName">SEU NOME</label><input id="bookingName" name="name" type="text" placeholder="Como podemos te chamar?" autocomplete="name" maxlength="80" required></div>
+            <div class="booking-field full"><label for="bookingService">TIPO DE SERVIÇO</label><select id="bookingService" name="service" required><option value="" selected disabled>Selecione o que você precisa</option><option value="Manutenção / reparo">Manutenção / reparo</option><option value="Troca de óleo">Troca de óleo</option><option value="Revisão">Revisão</option><option value="Outro serviço / tirar dúvida">Outro serviço / tirar dúvida</option></select></div>
+            <div class="booking-field"><label for="bookingDate">DATA DE PREFERÊNCIA</label><input id="bookingDate" name="date" type="date" required></div>
+            <div class="booking-field"><label for="bookingTime">HORÁRIO DE PREFERÊNCIA</label><input id="bookingTime" name="time" type="time" required></div>
+          </div>
+          <button class="button button-primary booking-submit" type="submit">Enviar solicitação pelo WhatsApp ↗</button>
+          <p class="booking-disclaimer">O WhatsApp abrirá com a mensagem preenchida para você revisar e enviar.</p>
+        </form>
+      </div>
+    </div></section>
+
     <section class="section" id="oleos"><div class="container">
       <div class="section-head reveal"><div class="eyebrow">CATÁLOGO</div><h2>Óleos e <span>produtos.</span></h2><p>Em breve, você poderá consultar aqui os produtos disponíveis e seus respectivos preços. Por enquanto, peça as informações diretamente pelo WhatsApp.</p></div>
       <div class="catalog-grid">
@@ -156,6 +204,32 @@
       locationTitle.textContent = "É aqui que estamos!";
       locationDescription.textContent = "A Genio Motos fica no bairro Boa Passagem, em Caicó. Toque no botão para abrir a rota.";
     }, 1700);
+
+    const bookingForm = document.getElementById("bookingForm");
+    const bookingDate = document.getElementById("bookingDate");
+    const today = new Date();
+    const localToday = [today.getFullYear(), String(today.getMonth() + 1).padStart(2, "0"), String(today.getDate()).padStart(2, "0")].join("-");
+    bookingDate.min = localToday;
+    bookingForm.addEventListener("submit", event => {
+      event.preventDefault();
+      if (!bookingForm.reportValidity()) return;
+      const formData = new FormData(bookingForm);
+      const [year, month, day] = String(formData.get("date")).split("-");
+      const date = day + "/" + month + "/" + year;
+      const message = [
+        "Olá! Gostaria de solicitar um agendamento na Genio Motos.",
+        "",
+        "*Nome:* " + String(formData.get("name")).trim(),
+        "*Serviço:* " + formData.get("service"),
+        "*Data desejada:* " + date,
+        "*Horário desejado:* " + formData.get("time"),
+        "",
+        "Esse horário está disponível?"
+      ].join("\n");
+      const url = "https://wa.me/" + CONTACT.whatsapp + "?text=" + encodeURIComponent(message);
+      window.open(url, "_blank", "noopener,noreferrer");
+    });
+
     const observer = new IntersectionObserver(entries => { entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add("visible"); observer.unobserve(entry.target); } }); }, { threshold: 0.14 });
     document.querySelectorAll(".reveal").forEach(element => observer.observe(element));
   </script>
