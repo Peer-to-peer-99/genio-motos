@@ -56,6 +56,14 @@
     .booking-intro p{color:var(--muted);font-size:14px}
     .booking-hint{display:flex;gap:12px;align-items:flex-start;margin-top:24px;padding:15px;border:1px solid rgba(25,199,121,.2);background:rgba(25,199,121,.06);border-radius:9px;color:#cbd8cf;font-size:12px}
     .booking-hint strong{color:var(--lime)}
+    .booking-hours{margin-top:27px;padding:21px;border:1px solid rgba(25,199,121,.27);border-radius:13px;background:linear-gradient(145deg,rgba(25,199,121,.1),rgba(16,27,21,.8));box-shadow:0 14px 35px rgba(0,0,0,.14)}
+    .booking-hours-title{display:flex;align-items:center;gap:12px;padding-bottom:15px;margin-bottom:8px;border-bottom:1px solid rgba(255,255,255,.09)}
+    .booking-hours-icon{width:39px;height:39px;display:grid;place-items:center;border-radius:10px;background:rgba(25,199,121,.15);color:var(--lime);font-size:21px}
+    .booking-hours-title strong{display:block;color:#f2fff6;font-size:14px}
+    .booking-hours-title small{display:block;color:var(--muted);font-size:11px;margin-top:2px}
+    .booking-hours-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 0;color:#bdc9c0;font-size:12px}
+    .booking-hours-row strong{color:var(--lime);font-size:12px;white-space:nowrap}
+    .booking-intro .booking-hint{margin-top:15px}
     .booking-form{padding:30px;border:1px solid rgba(25,199,121,.24);border-radius:14px;background:linear-gradient(145deg,#14221a,#0b1510);box-shadow:0 24px 65px rgba(0,0,0,.22)}
     .booking-form h3{font-family:var(--font-display);font-size:29px;text-transform:uppercase;margin:0 0 22px}
     .booking-fields{display:grid;grid-template-columns:1fr 1fr;gap:17px}
@@ -142,7 +150,7 @@
   <div class="topline"></div>
   <header><div class="container nav">
     <a class="brand" href="#inicio" aria-label="Genio Motos - início"><span class="brand-mark">G</span><span>GENIO <em>MOTOS</em></span></a>
-    <nav class="nav-links" id="navLinks" aria-label="Navegação principal"><a href="#inicio">Início</a><a href="#sobre">A oficina</a><a href="#servicos">Serviços</a><a href="#agendamento">Horários</a><a href="#agendamento">Agendar</a><a href="#oleos">Óleos</a><a href="#localizacao">Localização</a><a href="#contato">Contato</a></nav>
+    <nav class="nav-links" id="navLinks" aria-label="Navegação principal"><a href="#inicio">Início</a><a href="#sobre">A oficina</a><a href="#servicos">Serviços</a><a href="#agendamento">Agendamento</a><a href="#oleos">Óleos</a><a href="#localizacao">Localização</a><a href="#contato">Contato</a></nav>
     <a class="button button-primary" data-whatsapp href="#">Fale pelo WhatsApp <span>↗</span></a>
     <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
   </div></header>
@@ -177,12 +185,15 @@
       <div class="section-head reveal"><div class="eyebrow">RESERVE UM HORÁRIO</div><h2>Vamos cuidar da <span>sua moto?</span></h2><p>Preencha seus dados e envie uma solicitação de agendamento pelo WhatsApp. A oficina confirma a disponibilidade diretamente com você.</p></div>
       <div class="booking-layout">
         <div class="booking-intro reveal">
-          <div class="location-pin" aria-hidden="true">◷</div>
-          <div class="eyebrow">AGENDAMENTO SIMPLES</div>
-          <h3>Você escolhe.<br><span>A gente conversa.</span></h3>
-          <p>Informe o serviço que deseja, escolha uma data e um horário de preferência. Seus dados serão organizados em uma mensagem pronta para enviar à Genio Motos.</p>
-          <div class="booking-hint"><span>ⓘ</span><div><strong>Importante:</strong> o envio é uma solicitação. O horário só fica confirmado depois que a oficina responder pelo WhatsApp.</div></div>
-          <div class="booking-hint"><span>◷</span><div><strong>Horário de funcionamento:</strong><br>Segunda a sábado: 07h às 20h30.<br>Domingo: 07h às 12h.</div></div>
+          <div class="eyebrow">ATENDIMENTO GENIO MOTOS</div>
+          <h3>Agende sua visita.<br><span>Conte com a gente.</span></h3>
+          <p>Escolha o serviço, informe o melhor dia e horário e envie sua solicitação diretamente pelo WhatsApp.</p>
+          <div class="booking-hours">
+            <div class="booking-hours-title"><span class="booking-hours-icon">◷</span><div><strong>Horário de funcionamento</strong><small>Estamos esperando por você</small></div></div>
+            <div class="booking-hours-row"><span>Segunda a sábado</span><strong>07h – 20h30</strong></div>
+            <div class="booking-hours-row"><span>Domingo</span><strong>07h – 12h</strong></div>
+          </div>
+          <div class="booking-hint"><span>ⓘ</span><div><strong>Solicitação de agendamento:</strong> o horário só fica confirmado depois que a oficina responder pelo WhatsApp.</div></div>
         </div>
         <form class="booking-form reveal delay-1" id="bookingForm">
           <h3>Solicitar agendamento</h3>
