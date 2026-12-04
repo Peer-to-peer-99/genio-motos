@@ -92,6 +92,34 @@
     .whatsapp-float{position:fixed;right:24px;bottom:24px;z-index:30;width:57px;height:57px;border-radius:50%;display:grid;place-items:center;background:#20c979;color:#042112;font-size:25px;box-shadow:0 8px 30px rgba(0,0,0,.4);transition:transform .25s}.whatsapp-float:hover{transform:translateY(-5px) scale(1.04)}
     @media(max-width:800px){.nav-links{display:none;position:absolute;top:78px;left:0;right:0;background:#0b1710;padding:22px;width:100%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:18px}.nav-links.open{display:flex}.nav>.button{display:none}.menu-toggle{display:block}.hero{min-height:600px}.hero-image{background-position:center,center,62% center}.about-grid{grid-template-columns:1fr;gap:35px}.about-visual{min-height:440px}.cards{grid-template-columns:1fr 1fr}.contact-inner{align-items:flex-start;flex-direction:column}}
     @media(max-width:560px){.container{width:min(100% - 32px,1160px)}.nav{height:68px}.brand{font-size:24px}.nav-links{top:68px}.hero{min-height:590px}.hero-content{padding:85px 0 95px}.hero-image{background-image:linear-gradient(90deg,rgba(7,17,13,.95),rgba(7,17,13,.72)),linear-gradient(0deg,#07110d 0%,transparent 40%),url("https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=1200&q=80")}.hero-copy{font-size:14px}.section{padding:75px 0}.cards,.catalog-grid{grid-template-columns:1fr}.info-card{min-height:195px}.catalog-card{padding:20px;gap:16px}.catalog-art{flex-basis:82px;height:105px}.feature-list{grid-template-columns:1fr}.footer-row{align-items:flex-start;flex-direction:column}.whatsapp-float{right:16px;bottom:16px;width:52px;height:52px}.about-visual{min-height:410px}}
+
+    /* Assistente de atendimento */
+    .assistant-launcher{position:fixed;right:24px;bottom:94px;z-index:31;display:flex;align-items:center;gap:10px;border:1px solid rgba(25,199,121,.55);border-radius:999px;padding:12px 17px;background:#14251b;color:#effff5;font-size:13px;font-weight:700;box-shadow:0 10px 32px rgba(0,0,0,.4);cursor:pointer;transition:transform .2s,border-color .2s}
+    .assistant-launcher:hover{transform:translateY(-3px);border-color:var(--lime)}
+    .assistant-launcher-icon{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--lime);color:#052012;font-size:17px}
+    .assistant-panel{position:fixed;right:24px;bottom:158px;z-index:32;width:min(390px,calc(100vw - 28px));height:min(570px,calc(100dvh - 190px));min-height:390px;display:none;flex-direction:column;overflow:hidden;border:1px solid rgba(25,199,121,.38);border-radius:16px;background:#0b1710;box-shadow:0 24px 80px rgba(0,0,0,.6)}
+    .assistant-panel.open{display:flex;animation:assistant-in .2s ease-out}
+    @keyframes assistant-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+    .assistant-header{display:flex;align-items:center;justify-content:space-between;padding:16px 18px;background:linear-gradient(110deg,#123b25,#087a45);border-bottom:1px solid rgba(255,255,255,.1)}
+    .assistant-heading{display:flex;align-items:center;gap:11px}
+    .assistant-avatar{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#20c979;color:#042112;font-weight:800}
+    .assistant-heading strong{display:block;font-size:14px}.assistant-heading small{display:block;color:#d0f2dc;font-size:11px}
+    .assistant-close{border:0;background:transparent;color:white;font-size:25px;cursor:pointer;padding:3px 7px}
+    .assistant-messages{flex:1;overflow-y:auto;padding:17px 14px;display:flex;flex-direction:column;gap:12px;scroll-behavior:smooth}
+    .assistant-message{max-width:88%;padding:11px 13px;border-radius:12px;font-size:13px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere}
+    .assistant-message.bot{align-self:flex-start;background:#17271d;color:#e8f1eb;border:1px solid rgba(255,255,255,.07);border-top-left-radius:4px}
+    .assistant-message.user{align-self:flex-end;background:#0d7544;color:white;border-top-right-radius:4px}
+    .assistant-options{display:flex;flex-wrap:wrap;gap:7px;padding:0 14px 12px}
+    .assistant-option{border:1px solid rgba(25,199,121,.45);border-radius:999px;padding:8px 11px;background:rgba(25,199,121,.07);color:#caffdf;font-size:12px;cursor:pointer}
+    .assistant-option:hover{background:rgba(25,199,121,.18)}
+    .assistant-input-row{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line);background:#0e1c13}
+    .assistant-input-row input{min-width:0;flex:1;border:1px solid rgba(255,255,255,.15);border-radius:8px;padding:11px 12px;background:#07110d;color:white;font:13px var(--font-body);outline:none}
+    .assistant-input-row input:focus{border-color:var(--lime)}
+    .assistant-send{width:42px;border:0;border-radius:8px;background:var(--lime);color:#052012;font-size:18px;font-weight:800;cursor:pointer}
+    .assistant-privacy{padding:0 13px 10px;color:#829087;font-size:10px;text-align:center;background:#0e1c13}
+    .assistant-restart{border:0;background:none;color:var(--lime);font-size:12px;text-decoration:underline;cursor:pointer;padding:0 14px 12px;align-self:flex-start}
+    @media(max-width:560px){.assistant-launcher{right:16px;bottom:82px;padding:9px 13px}.assistant-panel{right:10px;bottom:145px;width:calc(100vw - 20px);height:min(570px,calc(100dvh - 165px))}}
+
     @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
   </style>
 </head>
@@ -198,6 +226,24 @@
     <div class="footer-copy">© <span id="year"></span> Genio Motos. Todos os direitos reservados.</div>
   </div></footer>
   <a class="whatsapp-float" data-whatsapp href="#" aria-label="Fale com a Genio Motos pelo WhatsApp" title="Fale pelo WhatsApp">◔</a>
+  <button class="assistant-launcher" id="assistantLauncher" type="button" aria-expanded="false" aria-controls="assistantPanel">
+    <span class="assistant-launcher-icon" aria-hidden="true">✦</span> Precisa de ajuda?
+  </button>
+  <section class="assistant-panel" id="assistantPanel" aria-label="Assistente de atendimento" aria-hidden="true">
+    <div class="assistant-header">
+      <div class="assistant-heading"><span class="assistant-avatar">G</span><div><strong>Assistente Genio Motos</strong><small>Vamos entender o que sua moto precisa</small></div></div>
+      <button class="assistant-close" id="assistantClose" type="button" aria-label="Fechar conversa">×</button>
+    </div>
+    <div class="assistant-messages" id="assistantMessages" role="log" aria-live="polite" aria-relevant="additions"></div>
+    <div class="assistant-options" id="assistantOptions"></div>
+    <form class="assistant-input-row" id="assistantInputForm">
+      <input id="assistantInput" type="text" maxlength="300" placeholder="Digite sua resposta..." aria-label="Sua resposta" autocomplete="off" required>
+      <button class="assistant-send" type="submit" aria-label="Enviar resposta">➜</button>
+    </form>
+    <div class="assistant-privacy">Suas respostas ficam nesta página até você fechar ou atualizar. Nada é salvo no site.</div>
+    <button class="assistant-restart" id="assistantRestart" type="button">Recomeçar conversa</button>
+  </section>
+
   <script>
     const CONTACT = { whatsapp: "558497030554", instagram: "https://www.instagram.com/anna.oliveira99/" };
     const whatsappUrl = "https://wa.me/" + CONTACT.whatsapp + "?text=" + encodeURIComponent("Olá! Gostaria de informações sobre a Genio Motos.");
@@ -243,6 +289,119 @@
       ].join("\n");
       const url = "https://wa.me/" + CONTACT.whatsapp + "?text=" + encodeURIComponent(message);
       window.open(url, "_blank", "noopener,noreferrer");
+    });
+
+
+    // Assistente guiado: coleta informações no navegador e só envia ao WhatsApp após ação do visitante.
+    const assistantLauncher = document.getElementById("assistantLauncher");
+    const assistantPanel = document.getElementById("assistantPanel");
+    const assistantClose = document.getElementById("assistantClose");
+    const assistantMessages = document.getElementById("assistantMessages");
+    const assistantOptions = document.getElementById("assistantOptions");
+    const assistantInputForm = document.getElementById("assistantInputForm");
+    const assistantInput = document.getElementById("assistantInput");
+    const assistantRestart = document.getElementById("assistantRestart");
+    const assistantData = {};
+    let assistantStep = 0;
+    const assistantQuestions = [
+      { key:"name", question:"Primeiro, como posso chamar você?", placeholder:"Seu nome" },
+      { key:"motorcycle", question:"Qual é a sua moto? Se souber, informe modelo e ano.", placeholder:"Ex.: Honda CG 160, 2022" },
+      { key:"problem", question:"O que está acontecendo com a moto?", options:["Não está ligando","Faz barulho ou vibra","Problema nos freios","Pneu ou roda","Vazamento de óleo","Troca de óleo ou revisão","Outro problema"] },
+      { key:"details", question:"Conte um pouco mais. Quando começou? O que você percebeu?", placeholder:"Descreva os sintomas..." },
+      { key:"running", question:"A moto ainda consegue funcionar e rodar?", options:["Sim, normalmente","Sim, mas com dificuldade","Não está funcionando","Não tenho certeza"] }
+    ];
+    function assistantAddMessage(message, sender){
+      const bubble = document.createElement("div");
+      bubble.className = "assistant-message " + sender;
+      bubble.textContent = message;
+      assistantMessages.appendChild(bubble);
+      assistantMessages.scrollTop = assistantMessages.scrollHeight;
+    }
+    function assistantAsk(){
+      assistantOptions.replaceChildren();
+      assistantInput.value = "";
+      const current = assistantQuestions[assistantStep];
+      assistantInput.placeholder = current.placeholder || "Escolha uma opção acima...";
+      assistantAddMessage(current.question,"bot");
+      if(current.options){
+        current.options.forEach(option => {
+          const button = document.createElement("button");
+          button.type = "button";
+          button.className = "assistant-option";
+          button.textContent = option;
+          button.addEventListener("click", () => assistantAnswer(option));
+          assistantOptions.appendChild(button);
+        });
+      } else {
+        assistantInput.focus();
+      }
+    }
+    function assistantAnswer(value){
+      const answer = String(value).trim().slice(0,300);
+      if(!answer) return;
+      assistantAddMessage(answer,"user");
+      assistantData[assistantQuestions[assistantStep].key] = answer;
+      assistantStep++;
+      if(assistantStep < assistantQuestions.length){
+        assistantAsk();
+      } else {
+        assistantFinish();
+      }
+    }
+    function assistantFinish(){
+      assistantOptions.replaceChildren();
+      assistantInputForm.hidden = true;
+      assistantAddMessage("Obrigado! Já tenho as informações principais. Confira o resumo e, se estiver tudo certo, envie para a oficina pelo WhatsApp.","bot");
+      const summary = [
+        "Olá! Conversei com o assistente do site da Genio Motos e gostaria de ajuda.",
+        "",
+        "*Nome:* " + assistantData.name,
+        "*Moto:* " + assistantData.motorcycle,
+        "*Problema/serviço:* " + assistantData.problem,
+        "*Detalhes:* " + assistantData.details,
+        "*A moto funciona?* " + assistantData.running,
+        "",
+        "Podem me orientar sobre o atendimento?"
+      ].join("\n");
+      const send = document.createElement("button");
+      send.type = "button";
+      send.className = "assistant-option";
+      send.textContent = "Enviar resumo pelo WhatsApp ↗";
+      send.addEventListener("click", () => {
+        const url = "https://wa.me/" + CONTACT.whatsapp + "?text=" + encodeURIComponent(summary);
+        window.open(url,"_blank","noopener,noreferrer");
+      });
+      assistantOptions.appendChild(send);
+      assistantAddMessage("Atenção: se a moto apresentar falha nos freios, instabilidade ou outro risco, evite utilizá-la até receber orientação profissional.","bot");
+    }
+    function assistantReset(){
+      Object.keys(assistantData).forEach(key => delete assistantData[key]);
+      assistantStep = 0;
+      assistantMessages.replaceChildren();
+      assistantInputForm.hidden = false;
+      assistantOptions.replaceChildren();
+      assistantAddMessage("Olá! 👋 Sou o assistente virtual da Genio Motos. Vou fazer algumas perguntas para entender melhor o que está acontecendo com sua moto. No final, você poderá enviar as respostas para nossa equipe.","bot");
+      assistantAsk();
+    }
+    function assistantOpen(){
+      assistantPanel.classList.add("open");
+      assistantPanel.setAttribute("aria-hidden","false");
+      assistantLauncher.setAttribute("aria-expanded","true");
+      if(!assistantMessages.childElementCount) assistantReset();
+      assistantInput.focus();
+    }
+    function assistantHide(){
+      assistantPanel.classList.remove("open");
+      assistantPanel.setAttribute("aria-hidden","true");
+      assistantLauncher.setAttribute("aria-expanded","false");
+    }
+    assistantLauncher.addEventListener("click", () => assistantPanel.classList.contains("open") ? assistantHide() : assistantOpen());
+    assistantClose.addEventListener("click",assistantHide);
+    assistantRestart.addEventListener("click",assistantReset);
+    assistantInputForm.addEventListener("submit",event => {
+      event.preventDefault();
+      if(!assistantInputForm.reportValidity()) return;
+      assistantAnswer(assistantInput.value);
     });
 
     const observer = new IntersectionObserver(entries => { entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add("visible"); observer.unobserve(entry.target); } }); }, { threshold: 0.14 });
